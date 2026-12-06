@@ -2,7 +2,7 @@ var buttons = document.querySelectorAll(".project-card, .project-secondary-butto
 
 var button_links = {
     "yt-card": "https://www.youtube.com/@Just_LavaKing",
-    "resouce-pack-card": "none",
+    "resource-pack-card": "https://modrinth.com/project/1XGrRWPR",
     "gun-pack-card": "pages/gunstuff.html",
     "gun-pack-video": "https://youtu.be/7Oy4-v7WJsM?si=KAJn30qxAsFD0AAO",
     "gunpack-1.0.0": "https://github.com/Lavaking-da-coder/Lava-Projects/releases/tag/Lava-gun-stuffz",
