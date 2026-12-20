@@ -21,8 +21,3 @@ buttons.forEach((button) => {
         window.open(button_links[button.id], "_blank", "noopener,noreferrer");
     });
 });
-
-// name: _discord.lavaprojects.geararr.net
-// type: TXT
-// Content: dh=3ab17ce9048a83e30cf0a7117b05070a18e8d742
-//
